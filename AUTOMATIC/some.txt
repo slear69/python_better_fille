@@ -1,0 +1,28 @@
+sdfefwafsd
+#chose = int(input("enter 1 to create a folder, 2 to create a file, 3 to delete a folder, 4 to delete a file, 5 to rename a folder, 6 to rename a file, evryting else stop: "))
+
+'''
+if chose == 1:
+    folder_name = input("enter the name of the folder you want to create: ")
+    os.mkdir(folder_name)
+elif chose == 2:
+    file_name = input("enter the name of the file you want to create: ")
+    with open(file_name, "w") as f:
+        pass
+elif chose == 3:
+    folder_name = input("enter the name of the folder you want to delete: ")
+    os.rmdir(folder_name)
+elif chose == 4:
+    file_name = input("enter the name of the file you want to delete: ")
+    os.remove(file_name)
+elif chose == 5:
+    old_folder_name = input("enter the current name of the folder: ")
+    new_folder_name = input("enter the new name of the folder: ")
+    os.rename(old_folder_name, new_folder_name)
+elif chose == 6:
+    old_file_name = input("enter the current name of the file: ")
+    new_file_name = input("enter the new name of the file: ")
+    os.rename(old_file_name, new_file_name)
+else :
+    pass
+'''
