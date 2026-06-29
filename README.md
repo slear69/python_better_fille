@@ -14,6 +14,9 @@ Current Features
 - Implement keyword-based AI file analysis (so the system can read and understand file content).
 - Build a proper, user-friendly Graphical User Interface (GUI).
 - Add advanced filter and search mechanics.
+- auto file nameing
+- surching files by description
+- and more
 
  How to Run (Development)
 *Stay tuned! A proper setup guide and GUI build will be added as the main functions are finalized.*
